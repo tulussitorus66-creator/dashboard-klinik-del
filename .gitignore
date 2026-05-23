@@ -1,13 +1,18 @@
-# Dependencies
+# dependencies
 node_modules/
 
-# Build output
+# production build
 dist/
 
-# Environment variables
+# environment variables
 .env
 .env.local
+.env.production
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/
+.idea/

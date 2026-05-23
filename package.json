@@ -1,14 +1,15 @@
 {
   "name": "frontend-klinik-del",
+  "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Dashboard Kesehatan Klinik Del dengan Visualisasi 3D dan AI Forecasting",
+  "homepage": "https://tulussitorus66.github.io/dashboard-klinik-del",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "clean": "rm -rf dist"
+    "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build"
   },
   "dependencies": {
     "@react-three/drei": "^9.88.0",
@@ -23,22 +24,7 @@
     "@types/react": "^18.2.37",
     "@types/react-dom": "^18.2.15",
     "@vitejs/plugin-react": "^4.2.0",
-    "vite": "^5.0.0"
-  },
-  "engines": {
-    "node": ">=18.0.0",
-    "npm": ">=9.0.0"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "vite": "^5.0.0",
+    "gh-pages": "^6.1.0"
   }
 }
